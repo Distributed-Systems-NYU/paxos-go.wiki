@@ -9,5 +9,6 @@ TODO
 ## Table of Contents:
 
 - [Architecture Outline](https://github.com/Distributed-Systems-NYU/paxos-go/wiki/Architecture-Outline)
-- Enhancements
-- Performance Analysis
+- [Performance Analysis](https://github.com/Distributed-Systems-NYU/paxos-go/wiki/Performance-Analysis)
+- [Enhancements](https://github.com/Distributed-Systems-NYU/paxos-go/wiki/Enhancements)
+
