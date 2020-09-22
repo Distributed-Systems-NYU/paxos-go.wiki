@@ -1,7 +1,13 @@
-## Paxos-go WIKI:
+# Paxos-go WIKI:
 
+## Deployment and Testing
 
-Table of Contents:
+```
+TODO 
+```
+
+## Table of Contents:
+
 - [Architecture Outline](https://github.com/Distributed-Systems-NYU/paxos-go/wiki/Architecture-Outline)
 - Enhancements
 - Performance Analysis
